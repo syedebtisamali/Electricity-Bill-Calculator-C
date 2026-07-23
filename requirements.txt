@@ -1,0 +1,7 @@
+# Project requirements (tooling)
+# Install one of these C compilers:
+# - gcc
+# - clang
+#
+# Optional:
+# - make
